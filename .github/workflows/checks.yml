@@ -20,3 +20,4 @@ jobs:
       - name: Run checks
         run: |
           node scripts/check-atlas.mjs
+          node scripts/build-locales.mjs --check
